@@ -1,0 +1,900 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Adrian Photolab — Portraits, guided from idea to final image</title>
+<meta name="description" content="Creative individual portraits ($150 flat, 5 images) and couples and family sessions ($350 flat, 15 images) with Adrian Photolab, traveling throughout Colorado ($60 per hour of round-trip driving time beyond the Denver metro area, based on the Google Maps estimate, quoted at booking) — plus two pay-what-you-can individual spots held open each month, no proof or explanation asked. You don't need to know what to ask for — Adrian guides the concept, posing, and selection." />
+<link rel="canonical" href="https://adrianphotolab.com/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Adrian Photolab" />
+<meta property="og:title" content="Adrian Photolab — Portraits, guided from idea to final image" />
+<meta property="og:description" content="You don't need to know what to ask for. Individual portraits $150 flat, couples &amp; families $350 flat, two pay-what-you-can spots each month — traveling throughout Colorado." />
+<meta property="og:url" content="https://adrianphotolab.com/" />
+<meta name="twitter:card" content="summary" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    color-scheme: light dark;
+    --paper:#eef0ee;
+    --paper-2:#e3e7e3;
+    --ink:#16191c;
+    --ink-soft:#454c52;
+    --line:#c9cfc9;
+    --card:#f7f8f6;
+    --accent:#b63a1e;
+    --accent-ink:#ffffff;
+    --accent-soft:#f3ddd4;
+    --frame:#20262b;
+    --frame-2:#39424a;
+    --shadow:0 24px 60px rgba(22,25,28,.14);
+    --radius:18px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --paper:#101315;
+      --paper-2:#171c1f;
+      --ink:#eef0ec;
+      --ink-soft:#aeb6b2;
+      --line:#2c3338;
+      --card:#181e22;
+      --accent:#e05a35;
+      --accent-ink:#ffffff;
+      --accent-soft:#3a211a;
+      --frame:#262e34;
+      --frame-2:#454f57;
+      --shadow:0 24px 60px rgba(0,0,0,.45);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{transition:none !important;animation:none !important}
+  }
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-size:17px;
+    line-height:1.55;
+    padding-bottom:calc(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)) + 76px);
+  }
+  @media (min-width:760px){ body{padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))} }
+  a{color:inherit}
+  button{font:inherit;cursor:pointer}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+  @media (min-width:760px){.wrap{padding:0 36px}}
+  .mono{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase}
+  .serif{font-family:"Cormorant Garamond",Georgia,serif}
+
+  /* ---------- nav ---------- */
+  header.nav{
+    position:sticky;top:0;z-index:40;
+    background:color-mix(in srgb,var(--paper) 88%,transparent);
+    backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-inner{display:flex;align-items:center;gap:18px;min-height:62px}
+  .brand{font-weight:700;letter-spacing:.16em;font-size:.82rem;text-transform:uppercase;text-decoration:none;white-space:nowrap}
+  .brand em{font-family:"Cormorant Garamond",serif;font-style:italic;text-transform:none;letter-spacing:0;font-size:1.15rem;font-weight:600}
+  .nav-links{display:none;gap:26px;margin-left:auto}
+  .nav-links a{text-decoration:none;color:var(--ink-soft);font-size:.92rem;font-weight:500;padding:10px 2px}
+  .nav-links a:hover{color:var(--ink)}
+  @media (min-width:1024px){.nav-links{display:flex}}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:9px;
+    min-height:48px;padding:12px 22px;border-radius:999px;
+    border:1px solid var(--ink);background:var(--ink);color:var(--paper);
+    font-weight:600;font-size:.95rem;text-decoration:none;text-align:center;
+    transition:transform .15s ease,background .15s ease,color .15s ease,border-color .15s ease;
+  }
+  .btn:hover{transform:translateY(-1px)}
+  .btn.accent{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+  .btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+  .btn.ghost:hover{border-color:var(--ink)}
+  .btn.small{min-height:44px;padding:9px 18px;font-size:.9rem}
+  .nav .btn{margin-left:auto}
+  @media (min-width:1024px){.nav .btn{margin-left:8px}}
+  .btn svg{flex:none}
+
+  /* ---------- hero ---------- */
+  .hero{padding:52px 0 40px}
+  @media (min-width:960px){
+    .hero{padding:84px 0 64px}
+    .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+  }
+  .hero .kicker{color:var(--accent);display:flex;align-items:center;gap:12px}
+  .hero .kicker::before{content:"";width:34px;height:1px;background:var(--accent)}
+  h1{
+    font-family:"Cormorant Garamond",Georgia,serif;
+    font-weight:500;font-size:clamp(2.9rem,8.5vw,5.4rem);
+    line-height:1.02;letter-spacing:-.01em;margin:20px 0 22px;
+  }
+  h1 em{font-style:italic;color:var(--accent)}
+  .lede{font-size:1.14rem;color:var(--ink-soft);max-width:34rem;margin:0 0 30px}
+  .lede strong{color:var(--ink);font-weight:600}
+  .hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px}
+  .hero-note{color:var(--ink-soft);font-size:.92rem;display:flex;flex-wrap:wrap;gap:8px 22px}
+  .hero-note span{display:inline-flex;align-items:center;gap:8px}
+  .hero-note i{width:6px;height:6px;border-radius:50%;background:var(--accent);flex:none}
+
+  /* guided-at-every-step panel */
+  .guide-panel{
+    margin-top:44px;background:var(--frame);border-radius:22px;padding:32px 28px 26px;
+    box-shadow:var(--shadow);color:#e9edea;position:relative;overflow:hidden;
+  }
+  .guide-panel::before{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background:radial-gradient(85% 70% at 100% 0%,rgba(224,90,53,.28),rgba(224,90,53,0) 60%);
+  }
+  .guide-panel > *{position:relative}
+  @media (min-width:960px){.guide-panel{margin-top:0;transform:rotate(1.2deg);padding:38px 36px 30px}}
+  .guide-panel .mono{color:#e58a6d}
+  .guide-panel h2{
+    color:#f2f4f1;font-size:clamp(2rem,4.5vw,2.7rem);margin:14px 0 8px;max-width:none;
+  }
+  .guide-panel h2 em{color:#e58a6d}
+  .guide-list{list-style:none;margin:10px 0 0;padding:0}
+  .guide-list li{
+    display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:baseline;
+    padding:18px 0;border-top:1px solid rgba(233,237,234,.16);
+  }
+  .guide-list .n{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:1.6rem;line-height:1;color:#e58a6d}
+  .guide-list h3{margin:0 0 3px;font-size:1.02rem;font-weight:600;color:#f2f4f1}
+  .guide-list p{margin:0;color:#aeb8b2;font-size:.95rem}
+  .guide-foot{margin:6px 0 0;padding-top:20px;border-top:1px solid rgba(233,237,234,.16)}
+  .guide-foot a{
+    color:#e9edea;font-weight:600;text-decoration:none;display:inline-flex;align-items:center;gap:9px;
+    min-height:44px;padding:8px 0;
+  }
+  .guide-foot a:hover{color:#e58a6d}
+  .guide-foot a svg{flex:none}
+
+  /* ---------- price strip ---------- */
+  .strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--paper-2)}
+  .strip-inner{display:grid;grid-template-columns:1fr 1fr;gap:0}
+  @media (min-width:860px){.strip-inner{grid-template-columns:repeat(4,1fr)}}
+  .strip-item{padding:20px 6px;text-align:center}
+  .strip-item + .strip-item{border-left:1px solid var(--line)}
+  @media (max-width:859px){
+    .strip-item:nth-child(3){border-left:none}
+    .strip-item:nth-child(n+3){border-top:1px solid var(--line)}
+  }
+  .strip-item b{display:block;font-family:"Cormorant Garamond",serif;font-size:1.9rem;font-weight:600;line-height:1.1}
+  .strip-item span{color:var(--ink-soft);font-size:.85rem}
+
+  /* ---------- sections ---------- */
+  section{padding:64px 0}
+  @media (min-width:960px){section{padding:92px 0}}
+  h2{
+    font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;
+    font-size:clamp(2.1rem,5.5vw,3.3rem);line-height:1.08;margin:14px 0 16px;max-width:20ch;
+  }
+  h2 em{font-style:italic;color:var(--accent)}
+  .section-lede{color:var(--ink-soft);max-width:42rem;margin:0 0 40px;font-size:1.05rem}
+  .eyebrow{color:var(--accent)}
+
+  /* anxieties */
+  .worries{display:grid;gap:14px}
+  @media (min-width:860px){.worries{grid-template-columns:repeat(3,1fr);gap:18px}}
+  .worry{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px}
+  .worry .q{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:1.45rem;line-height:1.25;margin:0 0 12px}
+  .worry p{margin:0;color:var(--ink-soft);font-size:.97rem}
+  .worry p strong{color:var(--ink)}
+
+  /* sessions */
+  .sessions{background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .cards{display:grid;gap:16px;align-items:stretch}
+  @media (min-width:860px){.cards{grid-template-columns:repeat(2,1fr);gap:20px;max-width:920px}}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:22px;
+    padding:30px 26px;display:flex;flex-direction:column;position:relative;
+  }
+  .card.featured{border-color:var(--ink);box-shadow:var(--shadow)}
+  .card .tag{
+    position:absolute;top:-13px;left:24px;background:var(--accent);color:#fff;
+    font-family:"IBM Plex Mono",monospace;font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;
+    padding:5px 12px;border-radius:999px;
+  }
+  .card h3{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:1.85rem;margin:4px 0 6px;line-height:1.1}
+  .card .for{color:var(--ink-soft);font-size:.95rem;margin:0 0 20px;min-height:0}
+  .price{display:flex;align-items:baseline;gap:8px;margin-bottom:4px}
+  .price b{font-family:"Cormorant Garamond",serif;font-size:3rem;font-weight:600;line-height:1}
+  .price span{color:var(--ink-soft);font-size:.9rem}
+  .includes{list-style:none;margin:18px 0 24px;padding:18px 0 0;border-top:1px solid var(--line);display:grid;gap:11px}
+  .includes li{display:flex;gap:11px;font-size:.96rem;color:var(--ink-soft)}
+  .includes li strong{color:var(--ink);font-weight:600}
+  .includes svg{flex:none;margin-top:3px;color:var(--accent)}
+  .card .spacer{flex:1}
+  .card .btn{width:100%}
+  .copy-row{margin-top:10px;text-align:center}
+  .copy-btn{
+    background:none;border:none;color:var(--ink-soft);font-size:.88rem;font-weight:500;
+    min-height:44px;padding:10px 14px;text-decoration:underline;text-underline-offset:3px;
+  }
+  .copy-btn:hover{color:var(--ink)}
+  .sessions-note{margin:26px 0 0;color:var(--ink-soft);font-size:.94rem;max-width:46rem}
+  .sessions-note strong{color:var(--ink)}
+
+  /* pay-what-you-can spots */
+  .pwyc{
+    margin-top:20px;background:var(--frame);color:#e9edea;border-radius:22px;
+    padding:30px 26px;display:grid;gap:22px;position:relative;overflow:hidden;
+  }
+  .pwyc::before{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background:radial-gradient(80% 90% at 100% 0%,rgba(224,90,53,.30),rgba(224,90,53,0) 60%);
+  }
+  .pwyc > *{position:relative}
+  @media (min-width:860px){
+    .pwyc{grid-template-columns:118px 1fr 248px;gap:36px;align-items:center;padding:38px 40px}
+  }
+  .pwyc-count{display:flex;align-items:baseline;gap:14px}
+  @media (min-width:860px){.pwyc-count{display:block}}
+  .pwyc-count b{
+    font-family:"Cormorant Garamond",serif;font-weight:600;font-size:4.6rem;
+    line-height:.9;color:#e58a6d;display:block;
+  }
+  .pwyc-count span{color:#aeb8b2}
+  .pwyc h3{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:2rem;line-height:1.12;margin:8px 0 10px}
+  .pwyc .mono{color:#e58a6d}
+  .pwyc p{margin:0;color:#c3ccc7;font-size:.98rem;max-width:38rem}
+  .pwyc p strong{color:#fff;font-weight:600}
+  .pwyc-points{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0}
+  .pwyc-points li{
+    border:1px solid rgba(233,237,234,.28);border-radius:999px;padding:6px 14px;
+    font-size:.86rem;color:#e9edea;
+  }
+  .pwyc-actions{display:grid;gap:2px}
+  .pwyc-actions .btn{width:100%}
+  .pwyc-actions .copy-btn{color:#c3ccc7}
+  .pwyc-actions .copy-btn:hover{color:#fff}
+
+  /* quiz */
+  .quiz{display:grid;gap:28px}
+  @media (min-width:960px){.quiz{grid-template-columns:1.15fr .85fr;gap:48px;align-items:start}}
+  .qblock{margin-bottom:30px}
+  .qblock:last-child{margin-bottom:0}
+  .qblock h3{font-size:1.02rem;font-weight:600;margin:0 0 14px;display:flex;gap:12px;align-items:baseline}
+  .qblock h3 .n{font-family:"IBM Plex Mono",monospace;font-size:.72rem;color:var(--accent);letter-spacing:.1em}
+  .options{display:flex;flex-wrap:wrap;gap:10px}
+  .opt{
+    min-height:48px;padding:11px 18px;border-radius:999px;border:1px solid var(--line);
+    background:var(--card);color:var(--ink);font-size:.94rem;font-weight:500;
+    transition:border-color .15s ease,background .15s ease,color .15s ease;
+  }
+  .opt:hover{border-color:var(--ink)}
+  .opt[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+  .result{
+    background:var(--frame);color:#e9edea;border-radius:22px;padding:32px 28px;
+    position:relative;overflow:hidden;
+  }
+  @media (min-width:960px){.result{position:sticky;top:92px}}
+  .result::before{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background:radial-gradient(90% 70% at 90% 0%,rgba(224,90,53,.32),rgba(224,90,53,0) 60%);
+  }
+  .result > *{position:relative}
+  .result .mono{color:#e58a6d}
+  .result h3{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:2.2rem;line-height:1.1;margin:12px 0 10px}
+  .result p{color:#c3ccc7;margin:0 0 18px;font-size:.98rem}
+  .result .rprice{font-family:"Cormorant Garamond",serif;font-size:1.6rem;margin:0 0 22px;color:#fff}
+  .result .rprice span{font-family:"Archivo",sans-serif;font-size:.88rem;color:#aeb8b2}
+  .result .btn{width:100%}
+  .result .copy-btn{color:#c3ccc7;width:100%}
+  .result .copy-btn:hover{color:#fff}
+
+  /* how it works */
+  .steps{display:grid;gap:0;border-top:1px solid var(--line)}
+  .step{display:grid;gap:6px;padding:26px 0;border-bottom:1px solid var(--line)}
+  @media (min-width:760px){
+    .step{grid-template-columns:110px 1fr 1.4fr;gap:28px;align-items:baseline}
+  }
+  .step .num{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:2rem;color:var(--accent);line-height:1}
+  .step h3{margin:0;font-size:1.12rem;font-weight:600}
+  .step p{margin:0;color:var(--ink-soft);font-size:.98rem;max-width:36rem}
+
+  /* recent work */
+  .recent{background:var(--frame);color:#e9edea}
+  .recent h2{color:#f2f4f1}
+  .recent h2 em{color:#e58a6d}
+  .recent .section-lede{color:#aeb8b2;margin-bottom:30px}
+  .recent .section-lede strong{color:#e9edea}
+  .recent .eyebrow{color:#e58a6d}
+  .recent-grid{display:grid;gap:36px}
+  @media (min-width:960px){.recent-grid{grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}}
+  .recent-actions{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px}
+  .recent .copy-btn{color:#c3ccc7}
+  .recent .copy-btn:hover{color:#fff}
+  .ig-tile{
+    display:block;text-decoration:none;color:#e9edea;
+    border:1px solid rgba(233,237,234,.26);border-radius:22px;
+    padding:30px 28px;background:rgba(255,255,255,.03);
+    transition:border-color .15s ease,transform .15s ease,background .15s ease;
+  }
+  .ig-tile:hover{border-color:rgba(229,138,109,.75);transform:translateY(-2px);background:rgba(255,255,255,.05)}
+  @media (min-width:960px){.ig-tile{padding:38px 36px}}
+  .ig-tile-top{display:flex;align-items:center;gap:14px;margin-bottom:26px}
+  .ig-badge{
+    width:52px;height:52px;flex:none;border:1px solid rgba(233,237,234,.3);border-radius:50%;
+    display:grid;place-items:center;color:#e58a6d;
+  }
+  .ig-tile-top .mono{color:#aeb8b2}
+  .ig-tile-top .arrow{margin-left:auto;color:#e58a6d;flex:none}
+  .ig-handle{
+    font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;
+    font-size:clamp(2.1rem,6vw,3rem);line-height:1.05;margin:0 0 12px;color:#f2f4f1;
+    overflow-wrap:anywhere;
+  }
+  .ig-tile p{margin:0 0 26px;color:#aeb8b2;font-size:.98rem;max-width:26rem}
+  .ig-tile .open{color:#e58a6d;font-weight:600;display:inline-flex;align-items:center;gap:9px}
+  .recent-steps{display:grid;gap:0;margin-top:52px;border-top:1px solid rgba(233,237,234,.16)}
+  @media (min-width:860px){.recent-steps{grid-template-columns:repeat(3,1fr);gap:36px}}
+  .recent-step{padding:24px 0 4px;border-bottom:1px solid rgba(233,237,234,.16)}
+  @media (min-width:860px){.recent-step{border-bottom:none;padding-bottom:0}}
+  .recent-step .n{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:1.7rem;line-height:1;color:#e58a6d;display:block;margin-bottom:10px}
+  .recent-step h3{margin:0 0 6px;font-size:1.02rem;font-weight:600;color:#f2f4f1}
+  .recent-step p{margin:0;color:#aeb8b2;font-size:.95rem}
+
+  /* faq */
+  .faq-list{border-top:1px solid var(--line);max-width:820px}
+  details{border-bottom:1px solid var(--line)}
+  summary{
+    list-style:none;cursor:pointer;min-height:56px;
+    display:flex;align-items:center;justify-content:space-between;gap:18px;
+    padding:18px 2px;font-weight:600;font-size:1.02rem;
+  }
+  summary::-webkit-details-marker{display:none}
+  summary .plus{flex:none;width:30px;height:30px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;color:var(--accent);transition:transform .2s ease}
+  details[open ] summary .plus{transform:rotate(45deg)}
+  details .a{padding:0 2px 22px;color:var(--ink-soft);max-width:44rem;font-size:.98rem}
+  details .a p{margin:0 0 10px}
+  details .a p:last-child{margin-bottom:0}
+
+  /* final cta */
+  .final{text-align:center;padding:84px 0 92px}
+  .final .mono{color:var(--accent)}
+  .final h2{margin-left:auto;margin-right:auto;max-width:22ch}
+  .final p{color:var(--ink-soft);max-width:36rem;margin:0 auto 32px}
+  .final .hero-ctas{justify-content:center;margin-bottom:14px}
+  .starter{
+    display:inline-block;background:var(--card);border:1px dashed var(--line);border-radius:14px;
+    padding:16px 22px;font-family:"Cormorant Garamond",serif;font-style:italic;font-size:1.3rem;margin-bottom:28px;
+  }
+
+  footer{border-top:1px solid var(--line);padding:34px 0 44px;color:var(--ink-soft);font-size:.9rem}
+  .foot-inner{display:flex;flex-wrap:wrap;gap:14px 34px;align-items:center;justify-content:space-between}
+  footer a{color:var(--ink);font-weight:600;text-decoration:none;padding:8px 0;display:inline-block}
+
+  /* mobile sticky cta */
+  .sticky-cta{
+    position:fixed;left:0;right:0;bottom:0;z-index:50;
+    padding:10px 16px calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+    background:color-mix(in srgb,var(--paper) 90%,transparent);
+    backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+    border-top:1px solid var(--line);
+  }
+  .sticky-cta .btn{width:100%}
+  @media (min-width:760px){.sticky-cta{display:none}}
+
+  .toast{
+    position:fixed;left:50%;bottom:calc(96px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+    transform:translate(-50%,16px);z-index:60;opacity:0;pointer-events:none;
+    background:var(--ink);color:var(--paper);border-radius:999px;padding:12px 22px;
+    font-size:.92rem;font-weight:600;box-shadow:var(--shadow);transition:opacity .2s ease,transform .2s ease;
+    max-width:calc(100vw - 32px);text-align:center;
+  }
+  @media (min-width:760px){.toast{bottom:28px}}
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top">Adrian <em>Photolab</em></a>
+    <nav class="nav-links" aria-label="Page sections">
+      <a href="#sessions">Sessions</a>
+      <a href="#which">Which fits me?</a>
+      <a href="#how">How it works</a>
+      <a href="#recent">Recent work</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn accent small" href="https://www.instagram.com/adrian.photolab/" target="_blank" rel="noopener">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg>
+      DM to book
+    </a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="mono kicker">Adrian Photolab · Portraits across Colorado</p>
+        <h1>You don&rsquo;t need to know <em>what to ask for.</em></h1>
+        <p class="lede">Most people who book aren&rsquo;t sure what they want — only that they&rsquo;d value having photos that feel like them. That&rsquo;s enough. <strong>Adrian guides the concept, the posing, and the final selection</strong>, so you never have to arrive with a polished idea.</p>
+        <div class="hero-ctas">
+          <a class="btn accent" href="https://www.instagram.com/adrian.photolab/" target="_blank" rel="noopener">Message @adrian.photolab</a>
+          <a class="btn ghost" href="#sessions">See sessions &amp; prices</a>
+        </div>
+        <div class="hero-note">
+          <span><i></i>Flat pricing — $150 / $350</span>
+          <span><i></i>2 pay-what-you-can spots each month</span>
+          <span><i></i>10-day turnaround</span>
+          <span><i></i>Travels throughout Colorado — $60/hr round-trip driving beyond the Denver metro</span>
+          <span><i></i>First-timers welcome</span>
+        </div>
+      </div>
+
+      <aside class="guide-panel" aria-labelledby="guide-h">
+        <p class="mono">Guided at every step</p>
+        <h2 id="guide-h">Concept. Posing. <em>Selection.</em></h2>
+        <ul class="guide-list">
+          <li>
+            <span class="n">1.</span>
+            <div>
+              <h3>The concept</h3>
+              <p>Shaped together, around who you are — no polished idea required from you.</p>
+            </div>
+          </li>
+          <li>
+            <span class="n">2.</span>
+            <div>
+              <h3>The posing</h3>
+              <p>Directed throughout the session, so you&rsquo;re never left guessing in front of the lens.</p>
+            </div>
+          </li>
+          <li>
+            <span class="n">3.</span>
+            <div>
+              <h3>The selection</h3>
+              <p>Your final images chosen with Adrian — the ones that genuinely look like you.</p>
+            </div>
+          </li>
+        </ul>
+        <p class="guide-foot">
+          <a href="https://www.instagram.com/adrian.photolab/" target="_blank" rel="noopener">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg>
+            See recent work on Instagram
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </p>
+      </aside>
+    </div>
+  </div>
+
+  <!-- PRICE STRIP -->
+  <div class="strip" aria-label="Session prices at a glance">
+    <div class="wrap strip-inner">
+      <div class="strip-item"><b>$150</b><span>Individual · 5 images · flat</span></div>
+      <div class="strip-item"><b>$350</b><span>Couples &amp; families · 15 images · flat</span></div>
+      <div class="strip-item"><b>2 / month</b><span>Pay-what-you-can individual spots</span></div>
+      <div class="strip-item"><b>10 days</b><span>Turnaround on your images</span></div>
+    </div>
+  </div>
+
+  <!-- REASSURANCE -->
+  <section aria-labelledby="worries-h">
+    <div class="wrap">
+      <p class="mono eyebrow">For people who almost didn&rsquo;t book</p>
+      <h2 id="worries-h">Unsure is a perfectly good <em>starting point.</em></h2>
+      <p class="section-lede">You don&rsquo;t need a concept, a pose list, or experience in front of a camera. Bring the vague feeling — &ldquo;I want photos I actually like of myself&rdquo; — and Adrian helps turn it into a session.</p>
+      <div class="worries">
+        <article class="worry">
+          <p class="q">&ldquo;I don&rsquo;t have an idea.&rdquo;</p>
+          <p>You don&rsquo;t need one. <strong>Shaping the concept together is part of the session</strong> — Adrian asks the right questions and proposes a direction that fits you, whether that&rsquo;s simple and honest or something more creative.</p>
+        </article>
+        <article class="worry">
+          <p class="q">&ldquo;I&rsquo;m awkward in photos.&rdquo;</p>
+          <p>Almost everyone says this. <strong>Posing is guided the whole way</strong> — where to stand, what to do with your hands, when to look away. You&rsquo;re never left guessing in front of the lens.</p>
+        </article>
+        <article class="worry">
+          <p class="q">&ldquo;I won&rsquo;t know which ones to pick.&rdquo;</p>
+          <p>Choosing is guided too. <strong>Adrian helps you narrow down to your final images</strong> — the ones that genuinely look like you at your best, not just the ones that are technically fine.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SESSIONS -->
+  <section class="sessions" id="sessions" aria-labelledby="sessions-h">
+    <div class="wrap">
+      <p class="mono eyebrow">Sessions</p>
+      <h2 id="sessions-h">Two sessions, <em>flat pricing.</em></h2>
+      <p class="section-lede">Pricing is based on the work, not the clock — so sessions can breathe. Every session includes Adrian&rsquo;s guidance on concept, posing, and selection, with a 10-day turnaround on your images. Adrian travels throughout Colorado. Driving beyond the Denver metro area is <strong>$60 per hour of round-trip driving time, based on the Google Maps estimate</strong>, quoted at booking — so there are no surprises. And each month, two individual spots are held open pay-what-you-can — the details are just below the sessions. Not sure which session is yours? <a href="#which">Try the quick guide below.</a></p>
+
+      <div class="cards">
+        <article class="card featured">
+          <span class="tag">Creative sessions</span>
+          <p class="mono eyebrow">Just you</p>
+          <h3>Individual Session</h3>
+          <p class="for">The creative one. For portraits with intention — personal, editorial, or somewhere in between.</p>
+          <div class="price"><b>$150</b><span>flat</span></div>
+          <ul class="includes">
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5"/></svg><span><strong>5 images</strong> included</span></li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5"/></svg><span>Typically <strong>1–2 hours</strong> — priced on the work, not the time</span></li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5"/></svg><span><strong>Creative concept</strong> shaped with Adrian — no idea required from you</span></li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5"/></svg><span>Guided posing &amp; final selection</span></li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5"/></svg><span><strong>10-day</strong> turnaround on your images</span></li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5"/></svg><span>Additional images <strong>$35 each</strong></span></li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5"/></svg><span><strong>Complimentary retouches</strong> — no guaranteed turnaround on retouches</span></li>
+          </ul>
+          <div class="spacer"></div>
+          <a class="btn accent" href="https://www.instagram.com/adrian.photolab/" target="_blank" rel="noopener">DM to book an individual session</a>
+          <div class="copy-row"><button class="copy-btn" type="button" data-copy="Hi Adrian — I'm interested in an individual session. I don't have a concept yet, but I'd love photos that feel like me.">Copy a starter message</button></div>
+        </article>
+
+        <article class="card">
+          <p class="mono eyebrow">Together</p>
+          <h3>Couples &amp; Families</h3>
+          <p class="for">Photos of the people who matter, together — guided so it feels natural, not staged.</p>
+          <div class="price"><b>$350</b><span>flat</span></div>
+          <ul class="includes">
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5"/></svg><span><strong>15 images</strong> included</span></li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5"/></svg><span>Typically <strong>2–4 hours</strong> — priced on the work, not the time</span></li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5"/></svg><span>Concept shaped around <strong>your people</strong> and what you want to remember</span></li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5"/></svg><span>Guided posing &amp; final selection</span></li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5"/></svg><span><strong>10-day</strong> turnaround on your images</span></li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5"/></svg><span>Additional images <strong>$35 each</strong></span></li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5"/></svg><span><strong>Complimentary retouches</strong> — no guaranteed turnaround on retouches</span></li>
+          </ul>
+          <div class="spacer"></div>
+          <a class="btn ghost" href="https://www.instagram.com/adrian.photolab/" target="_blank" rel="noopener">DM to book together</a>
+          <div class="copy-row"><button class="copy-btn" type="button" data-copy="Hi Adrian — we're interested in a couples/family session and would love your guidance on how it works.">Copy a starter message</button></div>
+        </article>
+      </div>
+
+      <article class="pwyc" aria-labelledby="pwyc-h">
+        <div class="pwyc-count">
+          <b>2</b>
+          <span class="mono">Spots<br />each month</span>
+        </div>
+        <div>
+          <p class="mono">Pay what you can</p>
+          <h3 id="pwyc-h">Two individual spots, held open every month.</h3>
+          <p>Good photos shouldn&rsquo;t only be for people who can comfortably afford them. Each month, <strong>two individual sessions are available pay-what-you-can</strong> — you name an amount that works for you. It&rsquo;s the <strong>same session</strong> as the flat $150 individual session: same guidance, same <strong>5 images</strong>, same <strong>10-day turnaround</strong>. No proof of income, no explanation asked, and no minimum — the amount stays private between you and Adrian.</p>
+          <ul class="pwyc-points">
+            <li>Same individual session</li>
+            <li>5 images included</li>
+            <li>10-day turnaround</li>
+            <li>No proof, no explanation</li>
+            <li>Amount stays private</li>
+          </ul>
+        </div>
+        <div class="pwyc-actions">
+          <a class="btn accent" href="https://www.instagram.com/adrian.photolab/" target="_blank" rel="noopener">DM to claim a spot</a>
+          <div class="copy-row"><button class="copy-btn" type="button" data-copy="Hi Adrian — I'd like to ask about one of this month's pay-what-you-can individual spots. Is one still open?">Copy a starter message</button></div>
+          <p style="font-size:.88rem;text-align:center">If this month&rsquo;s two spots are taken, just ask about next month.</p>
+        </div>
+      </article>
+
+      <p class="sessions-note"><strong>Flat means flat:</strong> $150 for an individual session, $350 for couples and families — the price reflects the work, not how long we shoot. The two pay-what-you-can individual spots each month are the one exception, held open on purpose. Want more than the included images? Additional images are $35 each, and retouches are complimentary (without a guaranteed turnaround). Adrian travels throughout Colorado. For any session, driving beyond the Denver metro area is <strong>$60 per hour of round-trip driving time, based on the Google Maps estimate</strong>, quoted at booking so there are no surprises — mention where you are when you message <a href="https://www.instagram.com/adrian.photolab/" target="_blank" rel="noopener">@adrian.photolab</a>, and Adrian will quote it from Google Maps before you commit to anything.</p>
+    </div>
+  </section>
+
+  <!-- WHICH FITS -->
+  <section id="which" aria-labelledby="which-h">
+    <div class="wrap">
+      <p class="mono eyebrow">Quick guide</p>
+      <h2 id="which-h">Which session <em>fits me?</em></h2>
+      <p class="section-lede">Answer three quick questions. There&rsquo;s no wrong answer — and if you&rsquo;re still torn, that&rsquo;s exactly what the first message is for.</p>
+
+      <div class="quiz">
+        <div>
+          <div class="qblock" data-q="who">
+            <h3><span class="n">01</span> Who&rsquo;s in the photos?</h3>
+            <div class="options">
+              <button class="opt" type="button" data-val="solo" aria-pressed="false">Just me</button>
+              <button class="opt" type="button" data-val="together" aria-pressed="false">Me and my partner</button>
+              <button class="opt" type="button" data-val="together" aria-pressed="false">Our family</button>
+            </div>
+          </div>
+          <div class="qblock" data-q="want">
+            <h3><span class="n">02</span> What sounds most like you?</h3>
+            <div class="options">
+              <button class="opt" type="button" data-val="creative" aria-pressed="false">I want something creative, made for me</button>
+              <button class="opt" type="button" data-val="keepsake" aria-pressed="false">I want photos of us to keep</button>
+              <button class="opt" type="button" data-val="unsure" aria-pressed="false">I&rsquo;m not sure — help me decide</button>
+            </div>
+          </div>
+          <div class="qblock" data-q="count">
+            <h3><span class="n">03</span> How many final images feel right?</h3>
+            <div class="options">
+              <button class="opt" type="button" data-val="unsure" aria-pressed="false">Not sure yet</button>
+              <button class="opt" type="button" data-val="5" aria-pressed="false">About 5</button>
+              <button class="opt" type="button" data-val="15" aria-pressed="false">A fuller set — 15</button>
+            </div>
+          </div>
+        </div>
+
+        <aside class="result" aria-live="polite">
+          <p class="mono" id="result-eyebrow">Your match</p>
+          <h3 id="result-title">Start with a question above</h3>
+          <p id="result-body">Pick whatever&rsquo;s closest — even a guess. We&rsquo;ll point you to the session that fits, and Adrian can fine-tune it with you in messages.</p>
+          <p class="rprice" id="result-price" hidden></p>
+          <a class="btn accent" id="result-cta" href="https://www.instagram.com/adrian.photolab/" target="_blank" rel="noopener">Message @adrian.photolab</a>
+          <button class="copy-btn" type="button" id="result-copy" data-copy="Hi Adrian — I want photos, but I'm not sure what to ask for. Can you help me figure out which session fits?">Copy a starter message</button>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section id="how" aria-labelledby="how-h" style="padding-top:0">
+    <div class="wrap">
+      <p class="mono eyebrow">How it works</p>
+      <h2 id="how-h">From &ldquo;I&rsquo;m not sure&rdquo; to <em>photos you love.</em></h2>
+      <div class="steps">
+        <div class="step">
+          <span class="num">1.</span>
+          <h3>Say hello</h3>
+          <p>Message <a href="https://www.instagram.com/adrian.photolab/" target="_blank" rel="noopener">@adrian.photolab</a> on Instagram. No polished brief needed — &ldquo;I want photos but don&rsquo;t know what to ask for&rdquo; is a complete first message.</p>
+        </div>
+        <div class="step">
+          <span class="num">2.</span>
+          <h3>Shape the idea together</h3>
+          <p>Adrian asks about you, what the photos are for, and what you&rsquo;re drawn to — then proposes a concept and confirms the session details with you before anything is booked.</p>
+        </div>
+        <div class="step">
+          <span class="num">3.</span>
+          <h3>Shoot, with direction</h3>
+          <p>Posing is guided throughout, so you&rsquo;re never standing there wondering what to do. Individual sessions typically run 1–2 hours and couples/family sessions 2–4 hours — but pricing is based on the work, not the time, so there&rsquo;s room to settle in. Adrian travels throughout Colorado; driving beyond the Denver metro area is $60 per hour of round-trip driving time, based on the Google Maps estimate, quoted at booking — so there are no surprises.</p>
+        </div>
+        <div class="step">
+          <span class="num">4.</span>
+          <h3>Choose &amp; receive</h3>
+          <p>Adrian helps you select your final images — 5 for an individual session, 15 for couples and families — with a 10-day turnaround. Additional images are available at $35 each, and retouches are complimentary, though without a guaranteed turnaround.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RECENT WORK -->
+  <section class="recent" id="recent" aria-labelledby="recent-h">
+    <div class="wrap">
+      <div class="recent-grid">
+        <div>
+          <p class="mono eyebrow">Recent work</p>
+          <h2 id="recent-h">The latest portraits live on <em>Instagram.</em></h2>
+          <p class="section-lede">Adrian&rsquo;s current work — individual creative sessions, couples, and families — is posted at <strong>@adrian.photolab</strong>. That&rsquo;s the best place to see his recent portraits and get a feel for what your own session could look like.</p>
+          <div class="recent-actions">
+            <a class="btn accent" href="https://www.instagram.com/adrian.photolab/" target="_blank" rel="noopener">See recent work on Instagram</a>
+            <button class="copy-btn" type="button" data-copy="Hi Adrian — I saw your recent work on Instagram and I'd love something in that spirit, but I'm not sure what to ask for.">Copy a starter message</button>
+          </div>
+        </div>
+        <a class="ig-tile" href="https://www.instagram.com/adrian.photolab/" target="_blank" rel="noopener" aria-label="Open Adrian Photolab on Instagram, @adrian.photolab, to see recent portraits">
+          <span class="ig-tile-top">
+            <span class="ig-badge">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg>
+            </span>
+            <span class="mono">Instagram</span>
+            <svg class="arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </span>
+          <span class="ig-handle">@adrian.photolab</span>
+          <p>Current individual, couples, and family portraits — and where every booking conversation starts.</p>
+          <span class="open">Open Instagram
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </span>
+        </a>
+      </div>
+      <div class="recent-steps">
+        <div class="recent-step">
+          <span class="n">1.</span>
+          <h3>Look for a feeling</h3>
+          <p>You don&rsquo;t need to find your exact session. Notice the mood or energy you&rsquo;d want for yourself.</p>
+        </div>
+        <div class="recent-step">
+          <span class="n">2.</span>
+          <h3>Save what catches your eye</h3>
+          <p>Save the post, or take a screenshot. That&rsquo;s a complete starting point — no brief required.</p>
+        </div>
+        <div class="recent-step">
+          <span class="n">3.</span>
+          <h3>Send it as your starting point</h3>
+          <p>DM it to Adrian with &ldquo;something like this, but for me&rdquo; — he&rsquo;ll shape the concept with you from there.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-h">
+    <div class="wrap">
+      <p class="mono eyebrow">Questions first-timers ask</p>
+      <h2 id="faq-h">Before you <em>message.</em></h2>
+      <div class="faq-list">
+        <details>
+          <summary>I don&rsquo;t have a concept. Is that a problem?<span class="plus" aria-hidden="true">+</span></summary>
+          <div class="a"><p>Not at all — it&rsquo;s the most common starting point. Adrian guides the concept with you, based on who you are and what you&rsquo;d value having photos of. You bring the vague feeling; he helps make it specific.</p></div>
+        </details>
+        <details>
+          <summary>I&rsquo;m not photogenic / I freeze up in front of cameras.<span class="plus" aria-hidden="true">+</span></summary>
+          <div class="a"><p>That&rsquo;s exactly what guided posing is for. You&rsquo;ll be directed through the session — where to stand, where to look, what to do with your hands — so you&rsquo;re never performing for the camera alone. Most people relax once they realize they don&rsquo;t have to invent anything.</p></div>
+        </details>
+        <details>
+          <summary>Which session should I choose?<span class="plus" aria-hidden="true">+</span></summary>
+          <div class="a">
+            <p><strong>Individual ($150 flat, 5 images)</strong> if it&rsquo;s just you and you want a creative session shaped around you. <strong>Couples &amp; families ($350 flat, 15 images)</strong> if the photos are of you together.</p>
+            <p>Still torn? Use the <a href="#which">quick guide above</a>, or just ask in your first message — recommending the right fit is part of Adrian&rsquo;s job.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Is the pricing really flat? How long is a session?<span class="plus" aria-hidden="true">+</span></summary>
+          <div class="a"><p>Yes — $150 for an individual session and $350 for couples and families, flat. Pricing is based on the work, not the time: an individual session typically runs 1–2 hours, and a couples or family session 2–4 hours, so there&rsquo;s room for the session to unfold without watching the clock.</p></div>
+        </details>
+        <details>
+          <summary>How do the pay-what-you-can spots work?<span class="plus" aria-hidden="true">+</span></summary>
+          <div class="a">
+            <p>Each month, Adrian holds <strong>two individual sessions</strong> open on a pay-what-you-can basis. You name an amount that works for you — there&rsquo;s no published minimum, no proof of income, and no explanation asked. The amount stays private between you and Adrian.</p>
+            <p>It&rsquo;s not a lesser session: it&rsquo;s the same individual session as the flat $150 one, with the same guidance on concept, posing, and selection, the same 5 images, and the same 10-day turnaround.</p>
+            <p>To claim a spot, send a DM to <a href="https://www.instagram.com/adrian.photolab/" target="_blank" rel="noopener">@adrian.photolab</a> and ask if one of this month&rsquo;s spots is still open. If both are taken, you&rsquo;re welcome to ask about next month. As with any session, mention where you are when you book: Adrian travels throughout Colorado, and driving beyond the Denver metro area is $60 per hour of round-trip driving time, based on the Google Maps estimate, quoted at booking so there are no surprises.</p>
+          </div>
+        </details>
+        <details>
+          <summary>What if I want more images, or a retouch?<span class="plus" aria-hidden="true">+</span></summary>
+          <div class="a"><p>Additional images beyond the included 5 or 15 are available at <strong>$35 each</strong>. Retouches are <strong>complimentary</strong>, though without a guaranteed turnaround time — your session images themselves still arrive within the 10-day turnaround.</p></div>
+        </details>
+        <details>
+          <summary>Do you travel?<span class="plus" aria-hidden="true">+</span></summary>
+          <div class="a"><p>Yes — Adrian travels throughout Colorado. Driving beyond the Denver metro area is <strong>$60 per hour of round-trip driving time, based on the Google Maps estimate</strong>, quoted at booking — so the travel cost is confirmed up front with no surprises. Just mention where you are and where you&rsquo;d like to shoot when you message to book.</p></div>
+        </details>
+        <details>
+          <summary>What do I wear? Where do we shoot? How long does it take?<span class="plus" aria-hidden="true">+</span></summary>
+          <div class="a"><p>You don&rsquo;t have to decide any of that alone. Once you&rsquo;ve talked through the concept, Adrian will help you think through what to wear and confirm where and when you&rsquo;ll shoot before you commit. As a guide, individual sessions typically run 1–2 hours and couples/family sessions 2–4 hours — priced on the work, not the time.</p></div>
+        </details>
+        <details>
+          <summary>When do I get my photos?<span class="plus" aria-hidden="true">+</span></summary>
+          <div class="a"><p>Plan on a <strong>10-day turnaround</strong> for your final images — 5 with an individual session, 15 with a couples or family session. Adrian guides the selection with you so the final set is the strongest one. Additional images are $35 each, and complimentary retouches are available without a guaranteed turnaround.</p></div>
+        </details>
+        <details>
+          <summary>How do I book?<span class="plus" aria-hidden="true">+</span></summary>
+          <div class="a"><p>Send a DM to <a href="https://www.instagram.com/adrian.photolab/" target="_blank" rel="noopener">@adrian.photolab</a> on Instagram. If you&rsquo;re not sure what to say, this is enough: <em>&ldquo;Hi Adrian — I want photos, but I don&rsquo;t know what to ask for.&rdquo;</em> He&rsquo;ll take it from there.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="final" aria-labelledby="final-h" style="padding-top:0">
+    <div class="wrap">
+      <p class="mono">Start here</p>
+      <h2 id="final-h">Your first message can be <em>this simple:</em></h2>
+      <p class="starter">&ldquo;Hi Adrian — I want photos, but I don&rsquo;t know what to ask for.&rdquo;</p>
+      <div class="hero-ctas">
+        <a class="btn accent" href="https://www.instagram.com/adrian.photolab/" target="_blank" rel="noopener">Open Instagram DM</a>
+        <button class="btn ghost" type="button" data-copy="Hi Adrian — I want photos, but I don't know what to ask for.">Copy that message</button>
+      </div>
+      <p>Adrian will ask the right questions, recommend the session that fits, and guide you from concept to final images.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap foot-inner">
+    <span><strong style="color:var(--ink)">Adrian Photolab</strong> · Individual, couples &amp; family portraits · Traveling throughout Colorado · $60/hr round-trip driving beyond the Denver metro area</span>
+    <a href="https://www.instagram.com/adrian.photolab/" target="_blank" rel="noopener">@adrian.photolab on Instagram</a>
+  </div>
+</footer>
+
+<div class="sticky-cta">
+  <a class="btn accent" href="https://www.instagram.com/adrian.photolab/" target="_blank" rel="noopener">DM @adrian.photolab to book</a>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- copy starter messages ---------- */
+  var toast = document.getElementById("toast");
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove("show"); }, 3200);
+  }
+  function copyText(text){
+    function done(){ showToast("Copied — paste it into your Instagram DM."); }
+    function fallback(){
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand("copy"); done(); }
+      catch(e){ showToast(text); }
+      document.body.removeChild(ta);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done, fallback);
+    } else { fallback(); }
+  }
+  document.addEventListener("click", function(e){
+    var btn = e.target.closest("[data-copy]");
+    if (btn){ copyText(btn.getAttribute("data-copy")); }
+  });
+
+  /* ---------- which session fits me ---------- */
+  var answers = { who:null, want:null, count:null };
+  var sessions = {
+    individual: {
+      title: "Individual Session",
+      price: "$150 flat · 5 images · typically 1–2 hours · 10-day turnaround",
+      body: "The creative session, shaped around you. You don't need a concept — Adrian builds one with you, guides the posing, and helps you pick the final five. Additional images are $35 each, with complimentary retouches.",
+      cta: "DM to book an individual session",
+      copy: "Hi Adrian — I'm interested in an individual session. I don't have a concept yet, but I'd love photos that feel like me."
+    },
+    together: {
+      title: "Couples & Families",
+      price: "$350 flat · 15 images · typically 2–4 hours · 10-day turnaround",
+      body: "A fuller set of the people who matter, together. Adrian guides the concept and posing so it feels natural — and helps you choose the final fifteen. Additional images are $35 each, with complimentary retouches.",
+      cta: "DM to book together",
+      copy: "Hi Adrian — we're interested in a couples/family session and would love your guidance on how it works."
+    }
+  };
+
+  var titleEl = document.getElementById("result-title");
+  var bodyEl = document.getElementById("result-body");
+  var priceEl = document.getElementById("result-price");
+  var ctaEl = document.getElementById("result-cta");
+  var copyEl = document.getElementById("result-copy");
+  var eyebrowEl = document.getElementById("result-eyebrow");
+
+  function recommend(){
+    var score = { individual:0, together:0 };
+    if (answers.who === "together") score.together += 5;
+    if (answers.who === "solo") score.individual += 5;
+    if (answers.want === "creative") score.individual += 3;
+    if (answers.want === "keepsake") score.together += 3;
+    if (answers.count === "5") score.individual += 2;
+    if (answers.count === "15") score.together += 2;
+    if (!score.individual && !score.together) return null;
+    return score.together > score.individual ? "together" : "individual";
+  }
+
+  function render(){
+    var answered = [answers.who, answers.want, answers.count].filter(Boolean).length;
+    if (!answered) return;
+    var key = recommend();
+    if (!key) return;
+    var s = sessions[key];
+    eyebrowEl.textContent = answered === 3 ? "Your match" : "So far, this fits";
+    titleEl.textContent = s.title;
+    bodyEl.textContent = s.body;
+    priceEl.hidden = false;
+    priceEl.innerHTML = "";
+    var span = document.createElement("span");
+    span.textContent = s.price;
+    priceEl.appendChild(span);
+    ctaEl.textContent = s.cta;
+    copyEl.setAttribute("data-copy", s.copy);
+  }
+
+  document.querySelectorAll(".qblock").forEach(function(block){
+    var q = block.getAttribute("data-q");
+    block.querySelectorAll(".opt").forEach(function(opt){
+      opt.addEventListener("click", function(){
+        block.querySelectorAll(".opt").forEach(function(o){ o.setAttribute("aria-pressed","false"); });
+        opt.setAttribute("aria-pressed","true");
+        answers[q] = opt.getAttribute("data-val");
+        render();
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>
